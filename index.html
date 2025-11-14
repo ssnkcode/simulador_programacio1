@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aprendizaje de JavaScript</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/FileSaver.js/2.0.5/FileSaver.min.js"></script>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo">Aprende JavaScript</div>
+
+                <!-- Menú hamburguesa -->
+                <div class="hamburger-menu" id="hamburger-menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+
+                <div class="nav-links">
+                    <a href="#" class="nav-link active" data-section="theory">Teoría</a>
+                    <a href="#" class="nav-link" data-section="exercises">Ejercicios</a>
+                    <a href="#" class="nav-link" data-section="quiz">Multiple Choice</a>
+                    <a href="#" class="nav-link" data-section="carrito">Modelo Carrito</a>
+                </div>
+                <button class="theme-toggle" id="theme-toggle">
+                    <i class="fas fa-moon"></i>
+                </button>
+            </nav>
+        </div>
+
+        <!-- Overlay para cerrar menú -->
+        <div class="menu-overlay" id="menu-overlay"></div>
+
+    </header>
+
+    <main class="container">
+        <!-- Sección de Teoría -->
+        <section id="theory" class="active">
+            <h1>Teoría de JavaScript</h1>
+            <div class="theory-content">
+                <!-- Contenido de teoría se cargará aquí -->
+            </div>
+        </section>
+
+        <!-- Sección de Ejercicios -->
+        <section id="exercises">
+            <h1>Ejercicios Prácticos</h1>
+            <div class="exercise-section">
+                <div class="exercise-list">
+                    <!-- Lista de ejercicios se cargará aquí -->
+                </div>
+                <div class="solution-area">
+                    <div class="solution-header">
+                        <h3 id="current-exercise-title">Selecciona un ejercicio</h3>
+                        <button class="btn btn-warning" id="show-answer">Ver Respuesta</button>
+                    </div>
+                    <textarea class="solution-input" id="solution-input" placeholder="Escribe tu solución aquí..."></textarea>
+                    <div class="solution-buttons">
+                        <button class="btn btn-primary" id="check-solution">Verificar Solución</button>
+                        <button class="btn btn-success" id="clear-solution">Limpiar</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección Multiple Choice -->
+        <section id="quiz">
+            <h1>Evaluación de Conocimientos</h1>
+            <div class="quiz-container">
+                <div class="quiz-header">
+                    <div class="timer" id="timer">20:00</div>
+                    <div class="question-counter" id="question-counter">Pregunta 1 de 20</div>
+                </div>
+                <div class="quiz-content">
+                    <!-- Preguntas se cargarán aquí -->
+                </div>
+                <div class="quiz-controls">
+                    <button class="btn btn-warning" id="prev-question">Anterior</button>
+                    <button class="btn btn-primary" id="next-question">Siguiente</button>
+                    <button class="btn btn-success" id="finish-quiz">Finalizar</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección Modelo Carrito -->
+        <section id="carrito">
+            <h1>Modelo de Carrito de Compras</h1>
+            <div class="carrito-container">
+                <p>Este es un ejemplo completo de un carrito de compras implementado en JavaScript. Puedes copiar el código para usarlo en tus proyectos.</p>
+                
+                <!-- Botón de descarga del proyecto -->
+                <div style="text-align: center; margin: 30px 0;">
+                    <button class="btn btn-success" id="download-project" style="padding: 15px 30px; font-size: 1.2rem;">
+                        <i class="fas fa-download"></i> Descargar Proyecto Completo (.ZIP)
+                    </button>
+                </div>
+
+                <h3>Código del Carrito (carrito.js)</h3>
+                <div class="carrito-code">
+                    <button class="copy-btn" data-code="carrito-code">Copiar</button>
+                    <pre id="carrito-code"><code>// Código del carrito se cargará aquí</code></pre>
+                </div>
+                
+                <h3>Código de la Aplicación (app.js)</h3>
+                <div class="carrito-code">
+                    <button class="copy-btn" data-code="app-code">Copiar</button>
+                    <pre id="app-code"><code>// Código de la aplicación se cargará aquí</code></pre>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Notificaciones -->
+    <div class="notification" id="notification"></div>
+
+    <!-- Botón de descarga -->
+    <button class="download-btn" id="download-pdf">
+        <i class="fas fa-download"></i>
+    </button>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Aprendizaje de JavaScript. Todos los derechos reservados Ssnk.</p>
+        </div>
+    </footer>
+    <script src="js/script.js"></script>
+</body>
+</html>
+

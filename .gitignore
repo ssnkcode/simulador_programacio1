@@ -1,0 +1,19 @@
+# Firebase - IGNORAR TODO
+.firebase/
+.firebaserc
+firebase.json
+firebase-debug.log*
+firebase-debug.*.log*
+
+# Archivos del sistema Windows
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Archivos temporales
+*.tmp
+*.temp
+
+# Archivos de IDE
+.vscode/
+.idea/

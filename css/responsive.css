@@ -1,0 +1,760 @@
+/* ===== RESPONSIVE STYLES ===== */
+
+/* Tablets y dispositivos medianos */
+@media (max-width: 1024px) {
+    .container {
+        padding: 0 15px;
+        max-width: 100%;
+    }
+    
+    .exercise-section {
+        gap: 1.5rem;
+    }
+    
+    .theory-content {
+        padding: 1.5rem;
+    }
+    
+    .carrito-container {
+        padding: 1.5rem;
+    }
+}
+
+/* Tablets pequeñas y móviles grandes */
+@media (max-width: 768px) {
+    /* Header y navegación */
+    nav {
+        flex-direction: column;
+        gap: 1rem;
+        padding: 1rem 0;
+    }
+    
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 0.5rem;
+    }
+    
+    .nav-links a {
+        padding: 0.4rem 0.8rem;
+        font-size: 0.9rem;
+    }
+    
+    /* Layout principal */
+    .exercise-section {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+    }
+    
+    section {
+        padding: 1rem 0;
+    }
+    
+    /* Teoría */
+    .theory-content {
+        padding: 1rem;
+        margin-bottom: 1rem;
+    }
+    
+    .topic {
+        margin-bottom: 1.5rem;
+        padding-bottom: 1rem;
+    }
+    
+    .code-example {
+        padding: 0.8rem;
+        font-size: 0.9rem;
+    }
+    
+    /* Ejercicios */
+    .solution-header {
+        flex-direction: column;
+        gap: 1rem;
+        align-items: flex-start;
+    }
+    
+    .solution-buttons {
+        flex-direction: column;
+        width: 100%;
+    }
+    
+    .btn {
+        width: 100%;
+        text-align: center;
+    }
+    
+    .exercise-list {
+        max-height: 400px;
+        padding: 1rem;
+    }
+    
+    .exercise-item {
+        padding: 0.8rem;
+        margin-bottom: 0.8rem;
+    }
+    
+    /* Quiz */
+    .quiz-container {
+        padding: 1.5rem;
+    }
+    
+    .quiz-header {
+        flex-direction: column;
+        gap: 1rem;
+        text-align: center;
+    }
+    
+    .quiz-controls {
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+    
+    .quiz-controls .btn {
+        width: 100%;
+    }
+    
+    /* Carrito */
+    .carrito-container {
+        padding: 1rem;
+    }
+    
+    .carrito-code {
+        padding: 1rem;
+        font-size: 0.85rem;
+    }
+    
+    .copy-btn {
+        position: relative;
+        top: 0;
+        right: 0;
+        margin-bottom: 1rem;
+        width: 100%;
+    }
+    
+    /* Textos */
+    h1 {
+        font-size: 1.8rem;
+        text-align: center;
+    }
+    
+    h2 {
+        font-size: 1.5rem;
+    }
+    
+    h3 {
+        font-size: 1.3rem;
+    }
+    
+    .logo {
+        font-size: 1.3rem;
+        text-align: center;
+    }
+}
+
+/* Móviles pequeños */
+@media (max-width: 480px) {
+    /* Ajustes generales */
+    .container {
+        padding: 0 10px;
+    }
+    
+    /* Header */
+    .nav-links {
+        flex-direction: column;
+        width: 100%;
+        gap: 0.3rem;
+    }
+    
+    .nav-links a {
+        text-align: center;
+        padding: 0.8rem;
+        width: 100%;
+    }
+    
+    /* Teoría y contenido */
+    .theory-content {
+        padding: 0.8rem;
+    }
+    
+    .topic h3 {
+        font-size: 1.2rem;
+    }
+    
+    .topic p {
+        font-size: 0.9rem;
+        line-height: 1.5;
+    }
+    
+    .code-example {
+        padding: 0.6rem;
+        font-size: 0.8rem;
+    }
+    
+    /* Ejercicios */
+    .solution-input {
+        min-height: 150px;
+        font-size: 0.9rem;
+        padding: 0.8rem;
+    }
+    
+    .exercise-list {
+        max-height: 300px;
+        padding: 0.8rem;
+    }
+    
+    .exercise-item {
+        padding: 0.7rem;
+        font-size: 0.9rem;
+    }
+    
+    /* Quiz */
+    .quiz-container {
+        padding: 1rem;
+    }
+    
+    .question h3 {
+        font-size: 1.1rem;
+    }
+    
+    .option {
+        padding: 0.8rem;
+        font-size: 0.9rem;
+    }
+    
+    /* Botones flotantes */
+    .download-btn {
+        bottom: 10px;
+        left: 10px;
+        padding: 0.8rem;
+        font-size: 0.9rem;
+    }
+    
+    .notification {
+        bottom: 10px;
+        right: 10px;
+        left: 10px;
+        text-align: center;
+    }
+    
+    /* Footer */
+    footer {
+        padding: 1rem 0;
+        font-size: 0.9rem;
+    }
+    
+    /* Botón de descarga del proyecto */
+    #download-project {
+        padding: 12px 20px !important;
+        font-size: 1rem !important;
+        width: 100%;
+    }
+}
+
+/* Dispositivos muy pequeños (menos de 360px) */
+@media (max-width: 360px) {
+    .container {
+        padding: 0 5px;
+    }
+    
+    .theory-content,
+    .exercise-list,
+    .solution-area,
+    .quiz-container,
+    .carrito-container {
+        padding: 0.6rem;
+    }
+    
+    h1 {
+        font-size: 1.6rem;
+    }
+    
+    .nav-links a {
+        padding: 0.6rem;
+        font-size: 0.85rem;
+    }
+    
+    .btn {
+        padding: 0.6rem 1rem;
+        font-size: 0.9rem;
+    }
+}
+
+/* Orientación landscape en móviles */
+@media (max-height: 500px) and (orientation: landscape) {
+    .exercise-list {
+        max-height: 200px;
+    }
+    
+    .solution-input {
+        min-height: 120px;
+    }
+    
+    header {
+        padding: 0.5rem 0;
+    }
+    
+    section {
+        padding: 1rem 0;
+    }
+}
+
+/* Mejoras de accesibilidad y legibilidad */
+@media (max-width: 768px) {
+    /* Mejorar contraste en modo oscuro */
+    .dark-mode .exercise-item {
+        border-left-color: var(--primary-color);
+        background-color: rgba(52, 152, 219, 0.15);
+    }
+    
+    /* Mejorar espaciado en textos largos */
+    .topic p {
+        text-align: justify;
+        hyphens: auto;
+    }
+    
+    /* Prevenir desbordamiento en código */
+    .code-example pre,
+    .carrito-code pre {
+        white-space: pre-wrap;
+        word-wrap: break-word;
+        word-break: break-all;
+    }
+}
+
+/* Ajustes para impresión */
+@media print {
+    .nav-links,
+    .theme-toggle,
+    .download-btn,
+    .copy-btn,
+    #download-project {
+        display: none !important;
+    }
+    
+    .container {
+        max-width: 100%;
+        padding: 0;
+    }
+}
+
+/* ===== RESPONSIVE STYLES ===== */
+
+/* Tablets y dispositivos medianos */
+@media (max-width: 1024px) {
+    .container {
+        padding: 0 15px;
+        max-width: 100%;
+    }
+    
+    .exercise-section {
+        gap: 1.5rem;
+    }
+    
+    .theory-content {
+        padding: 1.5rem;
+    }
+    
+    .carrito-container {
+        padding: 1.5rem;
+    }
+}
+
+/* Tablets pequeñas y móviles grandes */
+@media (max-width: 768px) {
+    /* Header y navegación - MENÚ HAMBURGUESA */
+    nav {
+        flex-direction: row;
+        justify-content: space-between;
+        position: relative;
+    }
+    
+    .nav-links {
+        position: fixed;
+        top: 0;
+        right: -100%;
+        width: 280px;
+        height: 100vh;
+        background-color: var(--secondary-color);
+        flex-direction: column;
+        padding: 2rem;
+        transition: var(--transition);
+        z-index: 1000;
+        box-shadow: -5px 0 15px rgba(0, 0, 0, 0.3);
+    }
+    
+    .nav-links.active {
+        right: 0;
+    }
+    
+    .nav-links a {
+        padding: 1rem;
+        border-radius: 6px;
+        text-align: left;
+        font-size: 1.1rem;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    }
+    
+    .nav-links a:last-child {
+        border-bottom: none;
+    }
+    
+    /* Botón hamburguesa */
+    .hamburger-menu {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        width: 30px;
+        height: 21px;
+        cursor: pointer;
+        z-index: 1001;
+    }
+    
+    .hamburger-menu span {
+        display: block;
+        height: 3px;
+        width: 100%;
+        background-color: white;
+        border-radius: 3px;
+        transition: var(--transition);
+    }
+    
+    .hamburger-menu.active span:nth-child(1) {
+        transform: rotate(45deg) translate(6px, 6px);
+    }
+    
+    .hamburger-menu.active span:nth-child(2) {
+        opacity: 0;
+    }
+    
+    .hamburger-menu.active span:nth-child(3) {
+        transform: rotate(-45deg) translate(6px, -6px);
+    }
+    
+    /* Overlay para cerrar menú */
+    .menu-overlay {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background-color: rgba(0, 0, 0, 0.5);
+        z-index: 999;
+        opacity: 0;
+        visibility: hidden;
+        transition: var(--transition);
+    }
+    
+    .menu-overlay.active {
+        opacity: 1;
+        visibility: visible;
+    }
+    
+    /* Layout principal */
+    .exercise-section {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+    }
+    
+    section {
+        padding: 1rem 0;
+    }
+    
+    /* Teoría */
+    .theory-content {
+        padding: 1rem;
+        margin-bottom: 1rem;
+    }
+    
+    .topic {
+        margin-bottom: 1.5rem;
+        padding-bottom: 1rem;
+    }
+    
+    .code-example {
+        padding: 0.8rem;
+        font-size: 0.9rem;
+    }
+    
+    /* Ejercicios */
+    .solution-header {
+        flex-direction: column;
+        gap: 1rem;
+        align-items: flex-start;
+    }
+    
+    .solution-buttons {
+        flex-direction: column;
+        width: 100%;
+    }
+    
+    .btn {
+        width: 100%;
+        text-align: center;
+    }
+    
+    .exercise-list {
+        max-height: 400px;
+        padding: 1rem;
+    }
+    
+    .exercise-item {
+        padding: 0.8rem;
+        margin-bottom: 0.8rem;
+    }
+    
+    /* Quiz */
+    .quiz-container {
+        padding: 1.5rem;
+    }
+    
+    .quiz-header {
+        flex-direction: column;
+        gap: 1rem;
+        text-align: center;
+    }
+    
+    .quiz-controls {
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+    
+    .quiz-controls .btn {
+        width: 100%;
+    }
+    
+    /* Carrito */
+    .carrito-container {
+        padding: 1rem;
+    }
+    
+    .carrito-code {
+        padding: 1rem;
+        font-size: 0.85rem;
+    }
+    
+    .copy-btn {
+        position: relative;
+        top: 0;
+        right: 0;
+        margin-bottom: 1rem;
+        width: 100%;
+    }
+    
+    /* Textos */
+    h1 {
+        font-size: 1.8rem;
+        text-align: center;
+    }
+    
+    h2 {
+        font-size: 1.5rem;
+    }
+    
+    h3 {
+        font-size: 1.3rem;
+    }
+    
+    .logo {
+        font-size: 1.3rem;
+    }
+}
+
+/* Móviles pequeños */
+@media (max-width: 480px) {
+    /* Ajustes generales */
+    .container {
+        padding: 0 10px;
+    }
+    
+    /* Menú hamburguesa más pequeño */
+    .nav-links {
+        width: 250px;
+        padding: 1.5rem;
+    }
+    
+    .nav-links a {
+        padding: 0.8rem;
+        font-size: 1rem;
+    }
+    
+    .hamburger-menu {
+        width: 25px;
+        height: 18px;
+    }
+    
+    /* Teoría y contenido */
+    .theory-content {
+        padding: 0.8rem;
+    }
+    
+    .topic h3 {
+        font-size: 1.2rem;
+    }
+    
+    .topic p {
+        font-size: 0.9rem;
+        line-height: 1.5;
+    }
+    
+    .code-example {
+        padding: 0.6rem;
+        font-size: 0.8rem;
+    }
+    
+    /* Ejercicios */
+    .solution-input {
+        min-height: 150px;
+        font-size: 0.9rem;
+        padding: 0.8rem;
+    }
+    
+    .exercise-list {
+        max-height: 300px;
+        padding: 0.8rem;
+    }
+    
+    .exercise-item {
+        padding: 0.7rem;
+        font-size: 0.9rem;
+    }
+    
+    /* Quiz */
+    .quiz-container {
+        padding: 1rem;
+    }
+    
+    .question h3 {
+        font-size: 1.1rem;
+    }
+    
+    .option {
+        padding: 0.8rem;
+        font-size: 0.9rem;
+    }
+    
+    /* Botones flotantes */
+    .download-btn {
+        bottom: 10px;
+        left: 10px;
+        padding: 0.8rem;
+        font-size: 0.9rem;
+    }
+    
+    .notification {
+        bottom: 10px;
+        right: 10px;
+        left: 10px;
+        text-align: center;
+    }
+    
+    /* Footer */
+    footer {
+        padding: 1rem 0;
+        font-size: 0.9rem;
+    }
+    
+    /* Botón de descarga del proyecto */
+    #download-project {
+        padding: 12px 20px !important;
+        font-size: 1rem !important;
+        width: 100%;
+    }
+}
+
+/* Dispositivos muy pequeños (menos de 360px) */
+@media (max-width: 360px) {
+    .container {
+        padding: 0 5px;
+    }
+    
+    .nav-links {
+        width: 220px;
+        padding: 1rem;
+    }
+    
+    .theory-content,
+    .exercise-list,
+    .solution-area,
+    .quiz-container,
+    .carrito-container {
+        padding: 0.6rem;
+    }
+    
+    h1 {
+        font-size: 1.6rem;
+    }
+    
+    .nav-links a {
+        padding: 0.6rem;
+        font-size: 0.9rem;
+    }
+    
+    .btn {
+        padding: 0.6rem 1rem;
+        font-size: 0.9rem;
+    }
+}
+
+/* Orientación landscape en móviles */
+@media (max-height: 500px) and (orientation: landscape) {
+    .nav-links {
+        padding-top: 4rem;
+        overflow-y: auto;
+    }
+    
+    .exercise-list {
+        max-height: 200px;
+    }
+    
+    .solution-input {
+        min-height: 120px;
+    }
+    
+    header {
+        padding: 0.5rem 0;
+    }
+    
+    section {
+        padding: 1rem 0;
+    }
+}
+
+/* Mejoras de accesibilidad y legibilidad */
+@media (max-width: 768px) {
+    /* Mejorar contraste en modo oscuro */
+    .dark-mode .exercise-item {
+        border-left-color: var(--primary-color);
+        background-color: rgba(52, 152, 219, 0.15);
+    }
+    
+    /* Mejorar espaciado en textos largos */
+    .topic p {
+        text-align: justify;
+        hyphens: auto;
+    }
+    
+    /* Prevenir desbordamiento en código */
+    .code-example pre,
+    .carrito-code pre {
+        white-space: pre-wrap;
+        word-wrap: break-word;
+        word-break: break-all;
+    }
+}
+
+/* Ajustes para impresión */
+@media print {
+    .nav-links,
+    .theme-toggle,
+    .download-btn,
+    .copy-btn,
+    #download-project,
+    .hamburger-menu {
+        display: none !important;
+    }
+    
+    .container {
+        max-width: 100%;
+        padding: 0;
+    }
+}
